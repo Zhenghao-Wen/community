@@ -7,7 +7,7 @@ namespace Ink_Canvas.Helpers
     {
         public static void DeleteFilesOlder(string directoryPath, int daysThreshold)
         {
-            string[] extensionsToDel = { ".icstk", ".png", ".jpg" };
+            string[] extensionsToDel = { ".icstk", ".png", ".jpg", ".jpeg", ".webp" };
             if (Directory.Exists(directoryPath))
             {
                 // 获取目录中的所有子目录
