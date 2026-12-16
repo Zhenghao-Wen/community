@@ -292,7 +292,7 @@
                 </handy:SettingsExpander.HeaderIcon>
                 <handy:Switch x:Name="ToggleSwitchSaveScreenshotsInDateFolders" Toggled="ToggleSwitchSaveScreenshotsInDateFolders_Toggled" />
                 <handy:SettingsExpander.Items>
-                  <handy:SettingsCard Header="{x:Static props:StorageStrings.Storage_ScreenshotFormat}">
+                  <handy:SettingsCard Header="{x:Static props:StorageStrings.Storage_ScreenshotFormat}" KeepChromeWhenExpanderItem="True" Margin="0,0,0,4">
                     <handy:SettingsCard.HeaderIcon>
                       <handy:Icon Glyph="{x:Static handy:SettingsIcons.Photo}" />
                     </handy:SettingsCard.HeaderIcon>
@@ -302,7 +302,7 @@
                       <ComboBoxItem Content="WEBP" Tag="2" />
                     </hc:ComboBox>
                   </handy:SettingsCard>
-                  <handy:SettingsCard x:Name="CardScreenshotWebpMode" Header="{x:Static props:StorageStrings.Storage_ScreenshotWebpMode}" Description="{x:Static props:StorageStrings.Storage_ScreenshotWebpModeDesc}" Visibility="Collapsed">
+                  <handy:SettingsCard x:Name="CardScreenshotWebpMode" Header="{x:Static props:StorageStrings.Storage_ScreenshotWebpMode}" Description="{x:Static props:StorageStrings.Storage_ScreenshotWebpModeDesc}" Visibility="Collapsed" KeepChromeWhenExpanderItem="True" Margin="0,0,0,4">
                     <handy:SettingsCard.HeaderIcon>
                       <handy:Icon Glyph="{x:Static handy:SettingsIcons.Photo}" />
                     </handy:SettingsCard.HeaderIcon>
@@ -311,7 +311,7 @@
                       <ComboBoxItem Content="{x:Static props:StorageStrings.Storage_ScreenshotWebpLossy}" Tag="1" />
                     </hc:ComboBox>
                   </handy:SettingsCard>
-                  <handy:SettingsCard x:Name="CardScreenshotJpegQuality" Header="{x:Static props:StorageStrings.Storage_ScreenshotJpegQuality}" Visibility="Collapsed">
+                  <handy:SettingsCard x:Name="CardScreenshotJpegQuality" Header="{x:Static props:StorageStrings.Storage_ScreenshotJpegQuality}" Visibility="Collapsed" KeepChromeWhenExpanderItem="True" Margin="0,0,0,4">
                     <handy:SettingsCard.HeaderIcon>
                       <handy:Icon Glyph="{x:Static handy:SettingsIcons.Crop}" />
                     </handy:SettingsCard.HeaderIcon>
@@ -320,7 +320,7 @@
                       <Slider Name="ScreenshotJpegQualitySlider" Width="200" Minimum="0" Maximum="100" IsSnapToTickEnabled="True" TickFrequency="1" TickPlacement="None" ValueChanged="ScreenshotJpegQualitySlider_ValueChanged" />
                     </handy:SimpleStackPanel>
                   </handy:SettingsCard>
-                  <handy:SettingsCard Header="{x:Static props:StorageStrings.Storage_ScreenshotScale}">
+                  <handy:SettingsCard Header="{x:Static props:StorageStrings.Storage_ScreenshotScale}" KeepChromeWhenExpanderItem="True" Margin="0,0,0,4">
                     <handy:SettingsCard.HeaderIcon>
                       <handy:Icon Glyph="{x:Static handy:SettingsIcons.Zoom}" />
                     </handy:SettingsCard.HeaderIcon>
@@ -331,13 +331,13 @@
                       <ComboBoxItem Content="{x:Static props:StorageStrings.Storage_ScreenshotScale_25}" Tag="3" />
                     </hc:ComboBox>
                   </handy:SettingsCard>
-                  <handy:SettingsCard Header="{x:Static props:StorageStrings.Storage_AutoSaveInkOnScreenshot}">
+                  <handy:SettingsCard Header="{x:Static props:StorageStrings.Storage_AutoSaveInkOnScreenshot}" KeepChromeWhenExpanderItem="True" Margin="0,0,0,4">
                     <handy:SettingsCard.HeaderIcon>
                       <handy:Icon Glyph="{x:Static handy:SettingsIcons.Save}" />
                     </handy:SettingsCard.HeaderIcon>
                     <handy:Switch x:Name="ToggleSwitchAutoSaveStrokesAtScreenshot" Toggled="ToggleSwitchAutoSaveStrokesAtScreenshot_Toggled" />
                   </handy:SettingsCard>
-                  <handy:SettingsCard Header="{x:Static props:StorageStrings.Storage_AutoScreenshotOnClear}">
+                  <handy:SettingsCard Header="{x:Static props:StorageStrings.Storage_AutoScreenshotOnClear}" KeepChromeWhenExpanderItem="True" Margin="0,0,0,4">
                     <handy:SettingsCard.HeaderIcon>
                       <handy:Icon Glyph="{x:Static handy:SettingsIcons.Save}" />
                     </handy:SettingsCard.HeaderIcon>

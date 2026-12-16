@@ -162,6 +162,9 @@ namespace Ink_Canvas.Windows.SettingsViews.Handy
         public static readonly DependencyProperty ShowBottomSeparatorProperty = DependencyProperty.Register(
             nameof(ShowBottomSeparator), typeof(bool), typeof(SettingsCard), new PropertyMetadata(false));
 
+        public static readonly DependencyProperty KeepChromeWhenExpanderItemProperty = DependencyProperty.Register(
+            nameof(KeepChromeWhenExpanderItem), typeof(bool), typeof(SettingsCard), new PropertyMetadata(false));
+
         static SettingsCard()
         {
             DefaultStyleKeyProperty.OverrideMetadata(typeof(SettingsCard), new FrameworkPropertyMetadata(typeof(SettingsCard)));
@@ -228,6 +231,16 @@ namespace Ink_Canvas.Windows.SettingsViews.Handy
         {
             get => (bool)GetValue(ShowBottomSeparatorProperty);
             set => SetValue(ShowBottomSeparatorProperty, value);
+        }
+
+        /// <summary>
+        /// 作为 SettingsExpander 子项时仍保留卡片底色和边框。
+        /// 用于需要与普通设置卡片（如“外观”页下拉项）保持一致的条目。
+        /// </summary>
+        public bool KeepChromeWhenExpanderItem
+        {
+            get => (bool)GetValue(KeepChromeWhenExpanderItemProperty);
+            set => SetValue(KeepChromeWhenExpanderItemProperty, value);
         }
 
         /// <summary>整卡片点击事件（兼容旧 ui:SettingsCard 的 Click 写法）。</summary>
@@ -369,8 +382,9 @@ namespace Ink_Canvas.Windows.SettingsViews.Handy
         {
             for (var i = 0; i < cards.Count; i++)
             {
-                cards[i].IsExpanderItem = true;
-                cards[i].ShowBottomSeparator = i < cards.Count - 1;
+                var keepChrome = cards[i].KeepChromeWhenExpanderItem;
+                cards[i].IsExpanderItem = !keepChrome;
+                cards[i].ShowBottomSeparator = !keepChrome && i < cards.Count - 1;
             }
         }
 

@@ -32,6 +32,11 @@ namespace Ink_Canvas.Windows.SettingsViews.Handy
                 FrameworkElement.LoadedEvent,
                 new RoutedEventHandler(OnComboLoaded),
                 true);
+            EventManager.RegisterClassHandler(
+                typeof(HandyControl.Controls.ComboBox),
+                FrameworkElement.LoadedEvent,
+                new RoutedEventHandler(OnComboLoaded),
+                true);
         }
 
         private static void OnComboLoaded(object sender, RoutedEventArgs e)
